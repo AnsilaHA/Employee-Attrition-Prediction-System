@@ -1,0 +1,11 @@
+EmployeeID,Gender,Age,Department,Job_Role,Monthly_Salary,Years_Experience,Work_Hours_Per_Week,Overtime,Job_Satisfaction,Distance_From_Home,Promotion_Last_5_Years,Training_Hours,Attrition
+E101,Male,25.0,HR,HR Executive,35000,2,40,Yes,3,5,0,20,1
+E102,Female,32.0,IT,Software Engineer,60000,5,45,No,4,12,1,35,0
+E103,Male,45.0,Finance,Accountant,75000,12,50,Yes,2,20,2,15,1
+E104,Female,29.0,Marketing,Marketing Manager,50000,4,42,No,5,8,1,40,0
+E105,,35.0,Sales,Sales Executive,45000,7,48,,3,15,0,25,1
+E106,Female,41.0,IT,Data Analyst,65000,10,44,No,4,10,2,30,0
+E107,Male,23.0,IT,Recruiter,30000,1,38,No,5,3,0,18,0
+E108,Female,38.0,Finance,Financial Analyst,70000,8,46,Yes,2,18,1,22,1
+E109,Male,,Marketing,Sales Manager,80000,15,52,Yes,1,25,3,12,1
+E110,Female,27.0,Marketing,SEO Specialist,40000,3,41,No,4,6,0,28,0
